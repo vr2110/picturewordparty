@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff7e8">
+  <title>Picture Word Party</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="background-shape shape-one"></div>
+  <div class="background-shape shape-two"></div>
+
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand" aria-label="Picture Word Party">
+        <span class="brand-sparkle" aria-hidden="true">✦</span>
+        <span>Picture Word Party</span>
+      </div>
+      <button id="mute-button" class="icon-button" type="button" aria-pressed="false" aria-label="Mute sounds">
+        <span id="sound-icon" aria-hidden="true">♪</span>
+        <span id="sound-label">Sound on</span>
+      </button>
+    </header>
+
+    <section id="game-screen" class="game-screen" aria-labelledby="game-prompt">
+      <div class="progress-row">
+        <span id="score-text" class="score-text">0 of 20</span>
+        <div class="progress-track" role="progressbar" aria-label="Words completed" aria-valuemin="0" aria-valuemax="20" aria-valuenow="0">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <h1 id="game-prompt">What is this?</h1>
+      <div id="picture-card" class="picture-card">
+        <img id="word-picture" src="" alt="Picture to identify">
+        <div class="picture-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+      </div>
+
+      <p id="feedback" class="feedback" aria-live="polite">Pick the matching word!</p>
+      <div id="answers" class="answer-grid" aria-label="Answer choices"></div>
+    </section>
+
+    <section id="reward-screen" class="reward-screen" hidden aria-labelledby="reward-title">
+      <div id="confetti" class="confetti" aria-hidden="true"></div>
+      <p class="reward-kicker">20 words complete!</p>
+      <h1 id="reward-title">You did it!</h1>
+      <div class="reward-frame">
+        <img id="reward-picture" src="" alt="A unicorn enjoying a fun activity">
+      </div>
+      <p id="reward-caption" class="reward-caption"></p>
+      <button id="play-again" class="play-again" type="button">Play again <span aria-hidden="true">↻</span></button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
